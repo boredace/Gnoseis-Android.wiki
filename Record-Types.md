@@ -4,7 +4,7 @@ The following is a list of current Record Types supported by the applications:
 
 |**Record Type Name**|**Record Type ID**|
 |---|---|
-|Note|1|
+|[Note](note)|1|
 |Contact|2|
 |Organization|3|
 |[Category](Category)|4|
