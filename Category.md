@@ -13,7 +13,7 @@ Category contains the following fields:
 
 Category can be linked with the following record types:
 
-Note\
+[Note](note)\
 Contact\
 Organization\
 Item
