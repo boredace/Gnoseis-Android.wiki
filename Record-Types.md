@@ -7,7 +7,7 @@ The following is a list of current Record Types supported by the applications:
 |Note|1|
 |Contact|2|
 |Organization|3|
-|Category|4|
+|(Category)[Category]|4|
 |Item|5|
 |LinkedRecord|5001|
 
