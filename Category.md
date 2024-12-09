@@ -1,3 +1,6 @@
+[Home](Home) \| [Record Types](record-types) \| Category
+
+\
 Represents a category used for organizing other record types. Category for example could be “Personal” or “Work”. User can create unlimited number of Categories.
 
 ### Functionality
